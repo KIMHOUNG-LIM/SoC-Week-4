@@ -1,18 +1,21 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Homework Week 3</title>
+    <title>Homework Week 4</title>
     <link rel="icon" href="images/cat.jpg">
     <link rel="stylesheet" href="styles/styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&display=swap" rel="stylesheet">  
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&display=swap"
+        rel="stylesheet">
 </head>
+
 <body>
     <div class="home-header">
-        <h1>Student Practice Webpage Week 3</h1>
+        <h1>Student Practice Webpage</h1>
         <p>HTML+ CSS Practice (Form + Table Advanced)</p>
     </div>
 
@@ -22,8 +25,18 @@
     </div>
 
     <div class="form-container">
+        <h2>Image Circle</h2>
+        <img class="cat-circle-photo" src="images/cat.jpg" alt="Cat Image">
+    </div>
+
+    <div class="form-container">
+        <h2>Image Oval</h2>
+        <img class="cat-oval-photo" src="images/cat.jpg" alt="Cat Image">
+    </div>
+
+    <div class="form-container">
         <h2>Advanced Table</h2>
-        <table class="home-advanced-table"  cellspacing="0" width="100%">
+        <table class="home-advanced-table">
             <tr>
                 <th rowspan="2">Name</th>
                 <th colspan="2">Score</th>
@@ -34,7 +47,7 @@
                 <th>CS</th>
             </tr>
             <tr>
-                <td >Taylor Swift</td>
+                <td>Taylor Swift</td>
                 <td>90</td>
                 <td>95</td>
                 <td>A</td>
@@ -47,28 +60,28 @@
             </tr>
         </table>
     </div>
-    
+
     <div class="form-container">
         <div class="form1">
             <h2>Form 1: Basic Info</h2>
 
             <form action="">
                 <div class="form-group">
-                    <label for="fullName">
+                    <label for="form1-fullName">
                         Full Name<span class="required"> *</span>
                     </label>
                     <input class="form-input" type="text" id="form1-fullName" required>
                 </div>
 
                 <div class="form-group">
-                    <label for="email">
+                    <label for="form1-email">
                         Email<span class="required"> *</span>
                     </label>
                     <input class="form-input" type="email" id="form1-email" required>
                 </div>
 
                 <div class="form-group">
-                    <label for="password">
+                    <label for="form1-password">
                         Password<span class="required"> *</span>
                     </label>
                     <input class="form-input" type="password" id="form1-password" required>
@@ -91,7 +104,6 @@
             <h2>Form 2: Survey</h2>
 
             <form action="">
-
                 <div class="form-group">
                     <label for="form2-selectCourse">
                         Choose Course<span class="required"> *</span>
@@ -158,9 +170,6 @@
             </form>
         </div>
     </div>
-
-   
-    
-    
 </body>
+
 </html>
