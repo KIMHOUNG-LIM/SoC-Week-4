@@ -1,0 +1,11 @@
+Requirements: 
+•  Add 2 new sections to your previous homework (as shown in the attached picture).
+ •  Update your work based on the individual feedback I provided today.
+ •  Use an external CSS stylesheet.
+ •  Improve your folder structure, file naming, and CSS class naming.
+ •  Improve your HTML structure and CSS styling
+ •  Instead of using <br>, using <div> and apply style (margin or padding)
+ •  Add favicon to your webpage
+ •  Improve your coding formating both html & css (eg. correct indentation, enter new line..)
+ •  Use Git to push your code to GitHub.
+ •  Create a Pull Request and share it with me via email.

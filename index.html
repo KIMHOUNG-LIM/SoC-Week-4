@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homework Week 3</title>
+    <link rel="icon" href="images/cat.jpg">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&display=swap" rel="stylesheet">  
+</head>
+<body>
+    <div class="home-header">
+        <h1>Student Practice Webpage</h1>
+        <p>HTML+ CSS Practice (Form + Table Advanced)</p>
+    </div>
+
+    <div class="home-image-section">
+        <h2>Image Section</h2>
+        <img class="home-cat-photo" src="images/cat.jpg" alt="Cat Image">
+    </div>
+
+    <div class="home-table-section">
+        <h2>Advanced Table</h2>
+        <table class="home-advanced-table"  cellspacing="0" width="100%">
+            <tr>
+                <th rowspan="2">Name</th>
+                <th colspan="2">Score</th>
+                <th rowspan="2">Grade</th>
+            </tr>
+            <tr>
+                <th>Math</th>
+                <th>CS</th>
+            </tr>
+            <tr>
+                <td >Taylor Swift</td>
+                <td>90</td>
+                <td>95</td>
+                <td>A</td>
+            </tr>
+            <tr>
+                <td>Justin Bieber</td>
+                <td>80</td>
+                <td>85</td>
+                <td>B</td>
+            </tr>
+        </table>
+    </div>
+    
+    <div class="form1-container">
+        <div class="form1">
+            <h2>Form 1: Basic Info</h2>
+            <form action="">
+                <label for="fullName">Full Name<span class="required"> *</span></label> <br>
+                <input type="text" id="form1-fullName" required><br><br>
+
+                <label for="email">Email<span class="required"> *</span></label> <br>
+                <input type="email" id="form1-email" required><br><br>
+
+                <label for="password">Password<span class="required"> *</span></label> <br>
+                <input type="password" id="form1-password" required><br><br>
+
+                <label for="uploadFile">Upload File</label><br>
+                <input type="file"><br><br>
+
+                <input class="botton" type="submit" value="Submit">
+                <input class="botton" type="reset" value="Reset"> 
+            </form>
+        </div>
+    </div>
+
+    <div class="form2-container">
+        <div class="form2">
+            <h2>Form 2: Survey</h2>
+            <form action="">
+                <span >Choose Course<span class="required"> *</span></span>
+                <select name="courseSelectMenu" id="form2-selectCourse">
+                    <option value="0">-- Select --</option>
+                    <option value="1">Computer Science</option>
+                    <option value="2">Data Science</option>
+                    <option value="3">Machine Learning</option>
+                    <option value="4">System Design</option>
+                    <option value="5">Pattern Design</option>
+                </select><br><br>
+
+                <span>Gender: </span><br>
+                <input type="radio" name="gender" id="survey-gender2">
+                <label for="survey-gender2">Male</label>
+                <input type="radio" name="gender" id="survey-gender1">
+                <label for="survey-gender1">Female</label>
+                <br><br>
+                <span>Skill: </span><br>
+                <input type="checkbox"  id="survey-html">
+                <label for="survey-html">HTML</label>
+
+                <input type="checkbox"  id="survey-css">
+                <label for="survey-css">CSS</label>
+
+                <input type="checkbox"  id="survey-js">
+                <label for="survey-js">JS</label>
+
+                <br><br>
+                <span >Phone<span class="required"> *</span></span><br>
+                <input type="tel" name="phone-number" id="survey-phoneNumber" required>
+                <br><br>
+                <span>Message</span><br>
+                <textarea >
+                </textarea><br><br>
+                <input class="botton" type="submit" value="Send">
+        </div>
+    </div>
+
+    <div class="testing">
+        <div class="box-testing">
+            <p>In these chapter, you will learn about following CSS background properties</p>
+        </div>
+    </div>
+
+    
+    
+</body>
+</html>

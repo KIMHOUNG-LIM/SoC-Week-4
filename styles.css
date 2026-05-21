@@ -1,0 +1,114 @@
+body {
+    background-color: white;
+    font-family: "Google Sans Flex", sans-serif;
+    margin: 0;
+}
+
+/* header section */
+.home-header {
+    text-align: center;
+    padding: 20px;
+    background-color: #04AA6D;
+    color: white;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+/* image section */
+.home-cat-photo{
+    border-radius: 15px;
+    width: 400px;
+    height: 250px;
+}
+/* container of each section */
+.home-image-section, .home-table-section, .form1-container, .form2-container
+{
+    padding: 15px;
+    border-radius: 15px;
+    background-color: white;
+    margin: 15px;
+    box-shadow: 0 4px 8px 0 #ddd;
+    border: 1px solid #ddd;
+}
+
+/* Table element style */
+table {
+  border-collapse: collapse; /* adjust table cell borders into a single  */
+  width: 100%;
+  text-align: center;
+}
+
+td, th {
+  border: 1px solid #ddd; /* border: width style(solid, dashed,..) color;*/
+  padding: 8px;
+}
+
+th {
+  background-color: #04AA6D;
+  color: white;
+}
+
+
+input[type=password], input[type=email], input[type=text], input[type=file], input[type=number], input[type=tel] textarea, select{
+    border: 1px solid #ddd;
+    padding: 8px;
+    border-radius: 10px;
+    width: 100%;
+}
+input[type=submit], input[type=reset]{
+    width: 80px;
+    height: 40px;
+    font-weight: bold;
+    background-color: #04AA6D;
+    border-radius: 15px;
+    color: white;
+    padding: 8px;
+    cursor: pointer;
+    border: none;
+}
+
+label {
+    font-weight: bold;
+      
+}
+
+/* form inside the container */
+.form1, .form2 {
+    width: 100%;
+    max-width: 500px;
+    margin: 25px auto;
+}
+
+span{
+    font-weight: bold; 
+}
+.required{
+    color: red;
+}
+
+/* for 
+box style try using position and border style */
+.testing{
+    border-radius: 10px;
+    margin: 20px;
+    padding: 20px;
+    border: 10px dotted #ddd;
+    height: 100vh;
+
+    background-image: url(images/cat.jpg);
+    background-size: cover;
+    background-color: black;
+    background-repeat: no-repeat;
+    /* background-origin: border-box; */
+    background-attachment: fixed;
+}
+
+.box-testing{
+    background-color: white;
+    border-radius: 10px;
+    width: 250px;
+    padding: 10px;
+
+}
+
+
