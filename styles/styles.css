@@ -1,5 +1,5 @@
 body {
-    background-color: white;
+    background-color: rgb(243, 243, 243);
     font-family: "Google Sans Flex", sans-serif;
     margin: 0;
 }
@@ -15,66 +15,89 @@ body {
 }
 
 /* image section */
-.home-cat-photo{
+.home-cat-photo {
     border-radius: 15px;
     width: 400px;
     height: 250px;
+    cursor: pointer;
 }
+
+.cat-circle-photo {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    cursor: pointer;
+}
+
+.cat-oval-photo {
+    width: 400px;
+    height: 250px;
+    border-radius: 50% / 25%;
+    /* horizontal rounding (left <> right direction) / vertical rounding (top <> bottom direction) */
+    object-fit: cover;
+    cursor: pointer;
+}
+
 /* container of each section */
-.form-container{
+.form-container {
     padding: 15px;
     border-radius: 15px;
     background-color: white;
     margin: 15px;
     box-shadow: 0 4px 8px 0 #ddd;
+    /*box-shadow: x-offset y-offset blur-radius spread-radius color;*/
     border: 1px solid #ddd;
 }
 
 /* Form Group Style in form 1 */
-.form-group{
+.form-group {
     margin-bottom: 20px;
 }
 
-.form-group > label{
-    display: block; /*we put this so that the label change from inline element (which take only width into block element which take the whole width of screen and result in no need br */
+.form-group>label {
+    display: block;
+    /*we put this so that the label change from inline element (take only width as needed) into block element (which take the whole width of screen) and result in no need br */
     margin-bottom: 5px;
 }
 
-.form-input{
+.form-input {
     border: 1px solid #ddd;
     padding: 8px;
     border-radius: 10px;
     width: 100%;
 }
-.option-group{
+
+.option-group {
     display: flex;
     gap: 10px;
 }
 
-.option-item{
+.option-item {
     padding: 5px;
 }
 
 /* Table element style */
 table {
-  border-collapse: collapse; /* adjust table cell borders into a single  */
-  width: 100%;
-  text-align: center;
+    border-collapse: collapse;
+    /* adjust table cell borders into a single  */
+    width: 100%;
+    text-align: center;
 }
 
-td, th {
-  border: 1px solid #ddd; /* border: width style(solid, dashed,..) color;*/
-  padding: 8px;
+td,
+th {
+    border: 1px solid #ddd;
+    /* border: width style(solid, dashed,..) color;*/
+    padding: 8px;
 }
 
 th {
-  background-color: #04AA6D;
-  color: white;
+    background-color: #04AA6D;
+    color: white;
 }
 
-
-
-.action-botton{
+.action-botton {
     width: 80px;
     height: 40px;
     font-weight: bold;
@@ -84,25 +107,33 @@ th {
     padding: 8px;
     cursor: pointer;
     border: none;
-    font-weight: bold;
-    
+}
+
+.action-botton:hover {
+    background-color: #0dfaa3;
+}
+
+tr:hover td {
+    background-color: #ddd;
 }
 
 label {
     font-weight: bold;
-      
+
 }
 
 /* form inside the container */
-.form1, .form2 {
+.form1,
+.form2 {
     width: 100%;
     max-width: 500px;
     margin: 25px auto;
 }
 
-span{
-    font-weight: bold; 
+span {
+    font-weight: bold;
 }
-.required{
+
+.required {
     color: red;
 }
